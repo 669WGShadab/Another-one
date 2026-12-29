@@ -1,0 +1,6 @@
+{
+  "name": "StudyOS",
+  "description": "A calm, unified study workspace for courses, tasks, structured notes, spaced-repetition flashcards, and focus sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
